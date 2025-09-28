@@ -1,0 +1,29 @@
+[
+  {
+    "role": "Software Engineer",
+    "organisation": "Inzpire Solutions",
+    "startDate": "Sept, 2022",
+    "endDate": "Present",
+    "experiences": ["vechicle tracking system"],
+    "imageSrc": "history/google.png"
+  },
+  {
+    "role": "Machine Learning Intern",
+    "organisation": "Retech Solutions",
+    "startDate": "Aug, 2021",
+    "endDate": "Aug, 2022",
+    "experiences": ["Weather Forecasting System"],
+    "imageSrc": "history/microsoft.png"
+  },
+  {
+    "role": "SWE Intern",
+    "organisation": "Codsoft",
+    "startDate": "Apr, 2023",
+    "endDate": "Jun, 2023",
+    "experiences": [
+      "Worked on component library",
+      "Helped create UI components"
+    ],
+    "imageSrc": "history/netflix.png"
+  }
+]
